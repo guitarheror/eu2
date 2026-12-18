@@ -1,0 +1,47 @@
+#feed-enxuto-aviso {
+  box-sizing: border-box;
+  max-width: 33rem;
+  margin: 5rem auto;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: #183533;
+  color: #f5fbf9;
+  font: 500 16px/1.5 system-ui, sans-serif;
+}
+
+#feed-enxuto-aviso a {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #aff0bf;
+  text-decoration: underline;
+}
+
+#feed-enxuto-aviso[data-tela-inteira] {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  max-width: none;
+  margin: 0;
+  border-radius: 0;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+}
+
+#feed-enxuto-status {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 2147483647;
+  padding: 9px 12px;
+  border: 1px solid #7fae9d;
+  border-radius: 9px;
+  color: #effff4;
+  background: #183533;
+  font: 650 13px/1.25 system-ui, sans-serif;
+  cursor: pointer;
+}
+#feed-enxuto-status:focus-visible {
+  outline: 3px solid #9dc9ff;
+  outline-offset: 2px;
+}
