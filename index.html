@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f5f0"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src https: http://localhost:8000 http://127.0.0.1:8000; img-src 'self' https://*.cdninstagram.com https://*.fbcdn.net; media-src https://*.cdninstagram.com https://*.fbcdn.net; object-src 'none'; base-uri 'self'; form-action 'self'">
+<title>Claro — seu feed</title><link rel="stylesheet" href="style.css"><link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+<header class="top"><a class="brand" href="./"><span class="logo">c.</span> claro</a><div class="top-actions"><span id="connection" class="connection">Desconectado</span><button class="icon" id="theme" title="Alternar tema" aria-label="Alternar tema">◐</button></div></header>
+<div class="layout">
+<aside class="side"><div class="side-label">NAVEGAÇÃO</div><nav id="nav" aria-label="Navegação principal">
+<button data-page="feed" class="active"><span>⌂</span> Feed</button><button data-page="search"><span>⌕</span> Perfis</button><button data-page="direct"><span>✉</span> Direct</button><button data-page="filters"><span>☷</span> Filtros</button><button data-page="settings"><span>⚙</span> Conexão</button></nav><div id="side-account" class="side-account"></div></aside>
+<main id="main" tabindex="-1"><div class="heading"><div><div class="eyebrow">SEU ESPAÇO</div><h1>Seu feed</h1></div></div><section class="panel intro"><div class="intro-icon">c.</div><h2>Um Instagram mais tranquilo.</h2><p>Conecte seu servidor privado para carregar publicações reais da sua conta.</p><button class="primary" id="initial-connect">Configurar conexão</button></section></main>
+<aside class="right"><div class="card sidecard"><h3>Seu ritmo</h3><p>Publicações recentes das pessoas que você segue. Sem rolagem infinita.</p><div class="rule"></div><div class="check">✓ Sem Reels</div><div class="check">✓ Sem recomendações identificadas</div><div class="check">✓ Filtros de contas</div></div><div class="card sidecard small"><h3>Integração experimental</h3><p>O conteúdo é fornecido pelo seu servidor. Não é um serviço oficial do Instagram.</p><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Abrir Instagram ↗</a></div></aside>
+</div>
+<div role="status" id="notice" aria-live="polite"></div>
+<dialog id="modal"><div class="dialog-title"><h2 id="modal-title"></h2><button class="icon" id="modal-close" aria-label="Fechar">×</button></div><div id="modal-body"></div></dialog>
+<script src="app.js" defer></script>
+</body></html>
